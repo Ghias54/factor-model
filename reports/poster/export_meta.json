@@ -1,0 +1,19 @@
+{
+  "monthly_returns_path": "reports/poster/monthly_returns_2011_2026.csv",
+  "growth_path": "reports/poster/growth_of_10k.csv",
+  "n_rows": 187,
+  "return_month_start": "2011-02-28",
+  "return_month_end": "2026-08-31",
+  "cost_bps_per_side": 10.0,
+  "stitch_notes": [],
+  "sp500": {
+    "symbol": "^GSPC",
+    "source_table": "market.index_price_daily",
+    "return_basis": "close_adj",
+    "total_return_vs_price_only": "dividend-adjusted (split + dividend); total-return proxy"
+  },
+  "benchmark_ann_return": {
+    "sp500": 0.12156430669448404,
+    "ff_market": 0.14026229309132665
+  }
+}
